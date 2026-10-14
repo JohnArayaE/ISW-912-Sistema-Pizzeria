@@ -38,6 +38,14 @@
   - [Acta de Inicio (Project Charter)](#31-acta-de-inicio-project-charter)
   - [Definición del Scrum Team](#32-definición-del-scrum-team)
   - [Análisis del entorno (Lean Canvas y EEFs)](#33-análisis-del-entorno-lean-canvas-y-eefs)
+- [Semana 4: Planificación ágil del trabajo](#semana-4-planificación-ágil-del-trabajo)
+  - [Criterios y horizonte de planificación](#41-criterios-y-horizonte-de-planificación)
+  - [Product Backlog inicial](#42-product-backlog-inicial)
+  - [Product Backlog refinado](#43-product-backlog-refinado)
+  - [Plan de Sprints de diez semanas](#44-plan-de-sprints-de-diez-semanas)
+  - [Sprint Backlogs y tareas](#45-sprint-backlogs-y-tareas)
+  - [Definition of Done](#46-definition-of-done-dod)
+  - [Seguimiento y control de cambios](#47-seguimiento-y-control-de-cambios)
 - [Próximas semanas](#próximas-semanas)
 
 ---
@@ -315,6 +323,180 @@ Se retoma el registro de **nueve interesados** de la [Semana 2](#21-identificaci
 #### 3.3.4 Relación con el enfoque híbrido
 
 El **componente predictivo** permite acordar límites, recursos, criterios de éxito y entregables generales. El **componente adaptativo**, organizado mediante Sprints, permite revisar incrementos, priorizar el Product Backlog y ajustar detalles a partir de las validaciones. Así se mantiene la coherencia con el enfoque seleccionado en la [Semana 2](#25-enfoque-de-gestión-del-proyecto).
+
+---
+
+## Semana 4: Planificación ágil del trabajo
+
+### 4.1 Criterios y horizonte de planificación
+
+Esta sección transforma el alcance acordado en las semanas anteriores en un plan de ejecución **propuesto para diez semanas de trabajo**. Se distinguen el **Product Backlog** (lista ordenada de necesidades del producto), el **Sprint Backlog** (objetivo, elementos seleccionados y plan de tareas de cada Sprint) y la **Definition of Done** (criterios comunes para considerar terminado un incremento).
+
+- **Horizonte de ejecución propuesto:** 10 semanas, distribuidas en 5 Sprints de 2 semanas. Esto no sustituye el período académico de 14 semanas descrito en el Acta de Inicio; las otras semanas corresponden al marco académico y no se asignan aquí como Sprints de desarrollo.
+- **Responsables:** Ryan (Product Owner y Developer) ordena el Product Backlog; John (Scrum Master y Developer) facilita el seguimiento. Ambos desarrollan, prueban y documentan.
+- **Prioridades:** P0 = imprescindible para el flujo básico; P1 = importante para la operación; P2 = mejora que puede reordenarse.
+- **Estado:** todo lo presentado es planificación inicial, **no evidencia de trabajo completado**. La selección final de cada Sprint se confirma en su planificación, según capacidad real y validaciones del dueño.
+- **Límite de alcance:** no se incluyen pagos en línea, gestión de inventario de ingredientes ni servicios externos de reparto.
+
+### 4.2 Product Backlog inicial
+
+Primera identificación de funcionalidades y necesidades derivadas del planteamiento del proyecto. Los identificadores **PB** se mantienen para facilitar la trazabilidad.
+
+| ID | Elemento del producto | Valor esperado | Prioridad inicial |
+|---|---|---|:---:|
+| PB-01 | Consultar catálogo de pizzas y combos | Acceso al menú sin llamar | P0 |
+| PB-02 | Ver detalles, tamaños y precios | Elegir correctamente | P0 |
+| PB-03 | Armar y modificar un carrito | Evitar errores en cantidades | P0 |
+| PB-04 | Registrar pedido y datos de contacto | Recibir pedidos estructurados | P0 |
+| PB-05 | Acceder al panel con autenticación | Restringir funciones administrativas | P0 |
+| PB-06 | Crear y editar productos y precios | Autonomía del negocio | P0 |
+| PB-07 | Consultar pedidos entrantes | Organizar preparación | P0 |
+| PB-08 | Cambiar estado de pedidos | Dar seguimiento operativo | P0 |
+| PB-09 | Consultar historial de ventas | Disponer de registros | P1 |
+| PB-10 | Gestionar promociones y descuentos | Actualizar ofertas | P1 |
+| PB-11 | Mostrar tiempo estimado de espera | Informar al cliente | P1 |
+| PB-12 | Indicar método de pago sin cobrar en línea | Conservar el cobro presencial | P1 |
+| PB-13 | Cerrar temporalmente el negocio | Evitar pedidos cuando no se atiende | P1 |
+| PB-14 | Adaptar la interfaz a móviles | Facilitar el uso | P0 |
+
+### 4.3 Product Backlog refinado
+
+Segunda versión del backlog: se expresan los elementos como historias de usuario con **criterios de aceptación comprobables** y se establece un orden de implementación. Es un refinamiento propuesto, sujeto a revisión con el dueño.
+
+| Orden | ID | Historia de usuario | Prioridad | Criterio de aceptación principal |
+|---:|---|---|:---:|---|
+| 1 | PB-01 | Como cliente, quiero ver el catálogo para conocer los productos disponibles. | P0 | Se muestran productos activos con nombre, imagen y precio correspondiente. |
+| 2 | PB-02 | Como cliente, quiero consultar tamaños y precios para escoger una opción. | P0 | Cada opción muestra su precio vigente y se puede seleccionar. |
+| 3 | PB-14 | Como cliente, quiero usar el sitio desde mi teléfono para navegar sin dificultad. | P0 | Catálogo y formularios son utilizables en pantalla móvil. |
+| 4 | PB-05 | Como dueño, quiero iniciar sesión para proteger la administración. | P0 | Las rutas administrativas requieren autenticación y permiten cerrar sesión. |
+| 5 | PB-06 | Como dueño, quiero actualizar productos y precios para mantener el menú vigente. | P0 | Los cambios válidos se guardan y se reflejan en el catálogo. |
+| 6 | PB-03 | Como cliente, quiero añadir, modificar o quitar productos del carrito para revisar mi compra. | P0 | Cantidades y total se recalculan correctamente. |
+| 7 | PB-04 | Como cliente, quiero registrar mi pedido con datos de contacto para que el negocio lo reciba. | P0 | Se valida la información, se registra el pedido y se confirma su recepción. |
+| 8 | PB-12 | Como cliente, quiero indicar cómo pagaré para coordinar el cobro al recibir mi pedido. | P1 | Se registra la opción elegida sin procesar un pago digital. |
+| 9 | PB-07 | Como dueño, quiero consultar pedidos entrantes para organizar la atención. | P0 | Los pedidos registrados aparecen en el panel con su detalle. |
+| 10 | PB-08 | Como dueño, quiero actualizar estados para controlar el avance de cada pedido. | P0 | El cambio se guarda y el estado actualizado es visible. |
+| 11 | PB-10 | Como dueño, quiero gestionar promociones para comunicar ofertas vigentes. | P1 | Se pueden activar/desactivar promociones y se muestra el precio aplicable. |
+| 12 | PB-13 | Como dueño, quiero pausar la recepción de pedidos para cerrar temporalmente. | P1 | El sitio informa el cierre y bloquea nuevos registros mientras esté activo. |
+| 13 | PB-09 | Como dueño, quiero consultar ventas por fechas para analizar la actividad. | P1 | El reporte lista pedidos y totales por rango seleccionado, según reglas acordadas. |
+| 14 | PB-11 | Como cliente, quiero conocer una espera estimada para planificar mi pedido. | P1 | Se presenta una estimación calculada con reglas validadas por el negocio. |
+
+**Dependencias principales:** PB-01 y PB-02 preceden al carrito; PB-03 precede al registro de pedidos; PB-04 precede a la consulta y actualización de pedidos; PB-05 protege las funciones administrativas; PB-09 depende de pedidos registrados y de una regla acordada para contabilizar ventas.
+
+### 4.4 Plan de Sprints de diez semanas
+
+| Sprint | Semanas | Objetivo del Sprint | Elementos seleccionados (propuesta) | Resultado demostrable |
+|---|---|---|---|---|
+| Sprint 1 | 1–2 | Preparar la base técnica y presentar el catálogo | PB-01, PB-02, PB-14 (base) | Catálogo navegable en móvil |
+| Sprint 2 | 3–4 | Habilitar la administración de productos | PB-05, PB-06 | Acceso protegido y edición de menú |
+| Sprint 3 | 5–6 | Completar el registro de pedidos | PB-03, PB-04, PB-12 | Pedido persistido desde carrito |
+| Sprint 4 | 7–8 | Gestionar pedidos y operación | PB-07, PB-08, PB-10, PB-13 | Panel operativo con estados y promociones |
+| Sprint 5 | 9–10 | Completar reportes, espera estimada y validación | PB-09, PB-11; integración final | Historial, estimación y pruebas de extremo a extremo |
+
+### 4.5 Sprint Backlogs y tareas
+
+Las siguientes tablas contienen **todas las tareas planificadas inicialmente** para ejecutar los elementos seleccionados, incluidas preparación, integración, pruebas, documentación y revisión. La columna de responsable indica quién coordina la tarea; ambos pueden colaborar. Estado inicial: **Pendiente** para todas las tareas.
+
+#### 4.5.1 Sprint 1 — Semanas 1 y 2
+
+**Objetivo:** disponer de un catálogo funcional y adaptable a móviles.
+
+| Tarea | PB | Actividad | Responsable | Estado |
+|---|---|---|---|---|
+| S1-01 | Transversal | Confirmar requisitos del catálogo y recopilar menú, tamaños y precios | Ryan | Pendiente |
+| S1-02 | Transversal | Configurar repositorio, estructura del proyecto y entorno de desarrollo | John | Pendiente |
+| S1-03 | PB-01 | Diseñar modelo de datos y carga inicial de productos | John | Pendiente |
+| S1-04 | PB-01 | Implementar consulta y listado de productos activos | John | Pendiente |
+| S1-05 | PB-02 | Construir vista de detalles, tamaños y precios | Ryan | Pendiente |
+| S1-06 | PB-14 | Adaptar navegación y catálogo a pantallas móviles | Ryan | Pendiente |
+| S1-07 | PB-01/02/14 | Probar catálogo, datos y visualización móvil; corregir defectos | Ambos | Pendiente |
+| S1-08 | Transversal | Documentar el incremento y demostrarlo al dueño | Ambos | Pendiente |
+
+#### 4.5.2 Sprint 2 — Semanas 3 y 4
+
+**Objetivo:** proteger el panel y permitir gestionar productos y precios.
+
+| Tarea | PB | Actividad | Responsable | Estado |
+|---|---|---|---|---|
+| S2-01 | PB-05 | Definir permisos y flujo de acceso administrativo | Ryan | Pendiente |
+| S2-02 | PB-05 | Implementar inicio y cierre de sesión | John | Pendiente |
+| S2-03 | PB-05 | Proteger rutas y operaciones administrativas | John | Pendiente |
+| S2-04 | PB-06 | Diseñar formularios de alta y edición de productos | Ryan | Pendiente |
+| S2-05 | PB-06 | Implementar persistencia y validación de productos y precios | John | Pendiente |
+| S2-06 | PB-06 | Reflejar cambios del panel en el catálogo público | Ryan | Pendiente |
+| S2-07 | PB-05/06 | Probar permisos, formularios, errores y actualización de datos | Ambos | Pendiente |
+| S2-08 | Transversal | Documentar y presentar el incremento para validación | Ambos | Pendiente |
+
+#### 4.5.3 Sprint 3 — Semanas 5 y 6
+
+**Objetivo:** permitir que el cliente registre un pedido completo sin pago en línea.
+
+| Tarea | PB | Actividad | Responsable | Estado |
+|---|---|---|---|---|
+| S3-01 | PB-03/04 | Definir datos y reglas del pedido con el dueño | Ryan | Pendiente |
+| S3-02 | PB-03 | Implementar selección de productos y tamaños en el carrito | Ryan | Pendiente |
+| S3-03 | PB-03 | Implementar cambio de cantidades, eliminación y cálculo del total | John | Pendiente |
+| S3-04 | PB-04 | Diseñar formulario de contacto y validaciones | Ryan | Pendiente |
+| S3-05 | PB-04 | Crear estructura de pedidos y persistencia de sus detalles | John | Pendiente |
+| S3-06 | PB-12 | Añadir selección informativa de método de pago, sin pasarela | Ryan | Pendiente |
+| S3-07 | PB-04 | Implementar confirmación y prevención de envíos duplicados | John | Pendiente |
+| S3-08 | PB-03/04/12 | Probar totales, validaciones y registro de pedidos | Ambos | Pendiente |
+| S3-09 | Transversal | Documentar y demostrar el flujo completo de compra | Ambos | Pendiente |
+
+#### 4.5.4 Sprint 4 — Semanas 7 y 8
+
+**Objetivo:** permitir al negocio atender pedidos y administrar promociones y disponibilidad.
+
+| Tarea | PB | Actividad | Responsable | Estado |
+|---|---|---|---|---|
+| S4-01 | PB-07 | Construir listado administrativo de pedidos con detalle | John | Pendiente |
+| S4-02 | PB-08 | Acordar estados y transiciones válidas con el dueño | Ryan | Pendiente |
+| S4-03 | PB-08 | Implementar actualización y persistencia de estados | John | Pendiente |
+| S4-04 | PB-10 | Diseñar gestión de promociones y descuentos | Ryan | Pendiente |
+| S4-05 | PB-10 | Implementar activación, vigencia y aplicación de promociones | John | Pendiente |
+| S4-06 | PB-13 | Implementar estado abierto/cerrado del negocio | John | Pendiente |
+| S4-07 | PB-13 | Informar cierre al cliente y bloquear pedidos nuevos | Ryan | Pendiente |
+| S4-08 | PB-07/08/10/13 | Probar estados, permisos, descuentos y bloqueo de pedidos | Ambos | Pendiente |
+| S4-09 | Transversal | Documentar y demostrar la operación del panel | Ambos | Pendiente |
+
+#### 4.5.5 Sprint 5 — Semanas 9 y 10
+
+**Objetivo:** completar consultas de ventas, estimación de espera y validación integral.
+
+| Tarea | PB | Actividad | Responsable | Estado |
+|---|---|---|---|---|
+| S5-01 | PB-09 | Definir con el dueño qué pedidos cuentan como venta y cómo calcular totales | Ryan | Pendiente |
+| S5-02 | PB-09 | Implementar consultas de historial y filtro por fechas | John | Pendiente |
+| S5-03 | PB-09 | Construir interfaz del historial y totales de ventas | Ryan | Pendiente |
+| S5-04 | PB-11 | Acordar reglas de estimación según carga de cocina | Ryan | Pendiente |
+| S5-05 | PB-11 | Implementar cálculo y presentación de espera estimada | John | Pendiente |
+| S5-06 | Transversal | Ejecutar pruebas integrales de catálogo, carrito, pedidos y panel | Ambos | Pendiente |
+| S5-07 | Transversal | Revisar controles de acceso, manejo de datos y límites de servicios gratuitos | John | Pendiente |
+| S5-08 | Transversal | Corregir defectos detectados y verificar regresiones | Ambos | Pendiente |
+| S5-09 | Transversal | Preparar despliegue, configuración y documentación de uso | John | Pendiente |
+| S5-10 | Transversal | Presentar demostración final y registrar observaciones del dueño | Ambos | Pendiente |
+
+### 4.6 Definition of Done (DoD)
+
+Un elemento del Product Backlog se considera **Terminado (Done)** únicamente cuando se cumplen **todos** los criterios aplicables de la siguiente lista. Si falta alguno, permanece pendiente o en proceso, aunque la interfaz parezca completa.
+
+- [ ] Cumple la historia de usuario y sus criterios de aceptación acordados.
+- [ ] El código está integrado en la rama principal o en la rama de entrega acordada y no presenta errores que impidan ejecutar la funcionalidad.
+- [ ] Se revisaron los cambios por el otro integrante o mediante revisión conjunta documentada.
+- [ ] Se ejecutaron pruebas pertinentes (funcionales, validaciones, permisos y casos de error) y se registró el resultado.
+- [ ] No quedan defectos críticos conocidos en la funcionalidad entregada.
+- [ ] La interfaz se verificó en móvil cuando corresponde al uso del cliente o del administrador.
+- [ ] Los datos se almacenan y recuperan correctamente cuando la funcionalidad requiere persistencia.
+- [ ] Se revisaron permisos y tratamiento de datos de contacto cuando corresponde.
+- [ ] Se actualizó la documentación necesaria (configuración, comportamiento o decisiones técnicas).
+- [ ] El incremento puede demostrarse y el equipo verificó su funcionamiento integrado.
+
+**Diferencia importante:** los **criterios de aceptación** son específicos de cada historia (tabla 4.3); la **DoD** es el estándar de calidad común a todos los incrementos. La aprobación comercial del dueño se documentará en la revisión, sin reemplazar las verificaciones técnicas de la DoD.
+
+### 4.7 Seguimiento y control de cambios
+
+En cada planificación de Sprint, Ryan revisará el orden del Product Backlog con base en el valor para el negocio y las observaciones del dueño; John facilitará la identificación de impedimentos y la coordinación. Ambos definirán las tareas y verificarán el cumplimiento de la DoD. Durante el Sprint se registrará el avance de cada tarea con estados **Pendiente, En proceso, En revisión o Terminada**.
+
+Al finalizar cada Sprint se demostrará el incremento, se registrará la retroalimentación y se actualizará el Product Backlog. Si una tarea no se completa, no se marcará como Done: se evaluará su continuidad y se replanteará en el siguiente Sprint. Los cambios que afecten costo, tiempo o exclusiones se contrastarán con el Acta de Inicio de la [Semana 3](#31-acta-de-inicio-project-charter).
 
 ---
 
