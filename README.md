@@ -46,6 +46,10 @@
   - [Sprint Backlogs y tareas](#45-sprint-backlogs-y-tareas)
   - [Definition of Done](#46-definition-of-done-dod)
   - [Seguimiento y control de cambios](#47-seguimiento-y-control-de-cambios)
+- [Semana 5: Historias de usuario del proyecto](#semana-5-historias-de-usuario-del-proyecto)
+  - [Criterios de elaboración](#51-criterios-de-elaboración)
+  - [Relación entre requerimientos e historias](#52-relación-entre-requerimientos-e-historias)
+  - [Historias de usuario](#53-historias-de-usuario)
 - [Próximas semanas](#próximas-semanas)
 
 ---
@@ -499,6 +503,363 @@ En cada planificación de Sprint, Ryan revisará el orden del Product Backlog co
 Al finalizar cada Sprint se demostrará el incremento, se registrará la retroalimentación y se actualizará el Product Backlog. Si una tarea no se completa, no se marcará como Done: se evaluará su continuidad y se replanteará en el siguiente Sprint. Los cambios que afecten costo, tiempo o exclusiones se contrastarán con el Acta de Inicio de la [Semana 3](#31-acta-de-inicio-project-charter).
 
 ---
+
+## Semana 5: Historias de usuario del proyecto
+
+### 5.1 Criterios de elaboración
+
+Se desarrollan las historias de usuario de los **14 requerimientos del Product Backlog** de la [Semana 4](#42-product-backlog-inicial), conservando sus identificadores y prioridades. Cada historia presenta título, requerimiento relacionado, descripción **Como / Quiero / Para**, prioridad, estimación, criterios de aceptación **Dado que / Cuando / Entonces** y notas para la conversación con el equipo y el dueño.
+
+- **Prioridad:** P0 = alta, imprescindible para el flujo básico; P1 = media, importante para la operación. Estos niveles conservan el significado definido en la Semana 4.
+- **Estimación:** se propone utilizar puntos de historia de la secuencia de Fibonacci **1, 2, 3, 5, 8…**, considerando esfuerzo, complejidad e incertidumbre. Los valores son propuestas para acordar entre John y Ryan; no equivalen a horas ni a días.
+- **Estado:** las historias y sus criterios constituyen un refinamiento propuesto. No representan funcionalidades implementadas o aprobadas por el dueño. Las reglas comerciales pendientes se indican en las notas de cada historia.
+- **Calidad:** para considerar terminada una historia deben cumplirse sus criterios de aceptación y la [Definition of Done](#46-definition-of-done-dod).
+
+### 5.2 Relación entre requerimientos e historias
+
+La numeración siguiente facilita localizar cada requerimiento; el orden de implementación continúa definido en el [Product Backlog refinado](#43-product-backlog-refinado).
+
+| ID | Requerimiento del proyecto | Historia desarrollada | Prioridad | Puntos propuestos |
+|---|---|---|:---:|:---:|
+| PB-01 | Consultar catálogo de pizzas y combos | [Consultar el catálogo](#531-pb-01-consultar-el-catálogo) | P0 | 3 |
+| PB-02 | Ver detalles, tamaños y precios | [Consultar y seleccionar tamaños](#532-pb-02-consultar-y-seleccionar-tamaños) | P0 | 3 |
+| PB-03 | Armar y modificar un carrito | [Administrar el carrito](#533-pb-03-administrar-el-carrito) | P0 | 5 |
+| PB-04 | Registrar pedido y datos de contacto | [Registrar un pedido](#534-pb-04-registrar-un-pedido) | P0 | 8 |
+| PB-05 | Acceder al panel con autenticación | [Acceder al panel administrativo](#535-pb-05-acceder-al-panel-administrativo) | P0 | 5 |
+| PB-06 | Crear y editar productos y precios | [Gestionar productos y precios](#536-pb-06-gestionar-productos-y-precios) | P0 | 5 |
+| PB-07 | Consultar pedidos entrantes | [Consultar pedidos entrantes](#537-pb-07-consultar-pedidos-entrantes) | P0 | 5 |
+| PB-08 | Cambiar estado de pedidos | [Actualizar el estado de los pedidos](#538-pb-08-actualizar-el-estado-de-los-pedidos) | P0 | 3 |
+| PB-09 | Consultar historial de ventas | [Consultar el historial de ventas](#539-pb-09-consultar-el-historial-de-ventas) | P1 | 5 |
+| PB-10 | Gestionar promociones y descuentos | [Gestionar promociones y descuentos](#5310-pb-10-gestionar-promociones-y-descuentos) | P1 | 5 |
+| PB-11 | Mostrar tiempo estimado de espera | [Consultar el tiempo estimado de espera](#5311-pb-11-consultar-el-tiempo-estimado-de-espera) | P1 | 5 |
+| PB-12 | Indicar método de pago sin cobrar en línea | [Indicar el método de pago](#5312-pb-12-indicar-el-método-de-pago) | P1 | 2 |
+| PB-13 | Cerrar temporalmente el negocio | [Pausar la recepción de pedidos](#5313-pb-13-pausar-la-recepción-de-pedidos) | P1 | 3 |
+| PB-14 | Adaptar la interfaz a móviles | [Utilizar el sitio desde un teléfono](#5314-pb-14-utilizar-el-sitio-desde-un-teléfono) | P0 | 5 |
+
+### 5.3 Historias de usuario
+
+#### 5.3.1 PB-01: Consultar el catálogo
+
+**Requerimiento relacionado:** PB-01 — Consultar catálogo de pizzas y combos.
+
+**Como** cliente de Moya’s Pizza,  
+**quiero** consultar el catálogo de pizzas y combos disponibles,  
+**para** conocer el menú y decidir qué comprar sin tener que llamar al negocio.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 3 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** existen productos activos, **cuando** el cliente ingresa al catálogo, **entonces** el sistema muestra su nombre, imagen y precio correspondiente.
+2. **Dado que** un producto está inactivo, **cuando** el cliente consulta el catálogo, **entonces** ese producto no aparece entre las opciones disponibles.
+3. **Dado que** no existen productos activos, **cuando** el cliente ingresa al catálogo, **entonces** el sistema muestra un mensaje indicando que no hay productos disponibles.
+4. **Dado que** una pizza tiene diferentes precios según su tamaño, **cuando** aparece en el catálogo, **entonces** el precio mostrado indica a qué tamaño corresponde.
+
+**Conversación y notas**
+
+Confirmar con el dueño los productos, imágenes y precios del catálogo inicial. La selección de tamaños se desarrolla en PB-02.
+
+#### 5.3.2 PB-02: Consultar y seleccionar tamaños
+
+**Requerimiento relacionado:** PB-02 — Ver detalles, tamaños y precios.
+
+**Como** cliente de Moya’s Pizza,  
+**quiero** consultar los tamaños disponibles de una pizza y seleccionar uno conociendo su precio,  
+**para** escoger la opción que se ajuste a mis necesidades y presupuesto.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 3 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el cliente está consultando el catálogo, **cuando** abre el detalle de una pizza, **entonces** el sistema muestra los tamaños disponibles y el precio vigente de cada uno.
+2. **Dado que** el cliente está viendo los tamaños de una pizza, **cuando** selecciona uno, **entonces** el sistema identifica claramente el tamaño elegido y su precio.
+3. **Dado que** el cliente ya seleccionó un tamaño, **cuando** selecciona otro, **entonces** el sistema reemplaza la selección anterior y muestra el precio de la nueva opción.
+4. **Dado que** un tamaño no está disponible para una pizza, **cuando** el cliente consulta su detalle, **entonces** el sistema no permite seleccionarlo.
+
+**Conversación y notas**
+
+Confirmar con el dueño los tamaños y precios de cada pizza. Esta historia depende del catálogo de PB-01. Agregar la selección al carrito corresponde a PB-03.
+
+#### 5.3.3 PB-03: Administrar el carrito
+
+**Requerimiento relacionado:** PB-03 — Armar y modificar un carrito.
+
+**Como** cliente de Moya’s Pizza,  
+**quiero** agregar productos al carrito, modificar sus cantidades y eliminarlos,  
+**para** revisar y ajustar mi compra antes de registrar el pedido.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el cliente seleccionó un producto disponible y su tamaño cuando corresponde, **cuando** lo agrega al carrito, **entonces** el sistema muestra su nombre, tamaño, cantidad, precio unitario y subtotal.
+2. **Dado que** el carrito contiene productos, **cuando** el cliente cambia una cantidad por un número entero mayor que cero, **entonces** el sistema recalcula el subtotal de esa línea y el total de la compra.
+3. **Dado que** el cliente intenta ingresar una cantidad negativa, decimal o igual a cero, **cuando** confirma el cambio, **entonces** el sistema rechaza el valor e indica que debe ingresar un número entero mayor que cero.
+4. **Dado que** el carrito contiene un producto, **cuando** el cliente lo elimina, **entonces** el sistema retira esa línea y recalcula el total. Si era el último producto, muestra el carrito vacío y el total en cero.
+5. **Dado que** el carrito tiene varias líneas, **cuando** el cliente revisa el resumen, **entonces** cada subtotal corresponde al precio unitario aplicable multiplicado por la cantidad y el total coincide con la suma de los subtotales.
+
+**Conversación y notas**
+
+Depende de PB-01 y PB-02. Confirmar si el negocio necesita un límite de cantidad por producto. La aplicación de descuentos se valida junto con PB-10 cuando esté disponible; el registro del pedido corresponde a PB-04.
+
+#### 5.3.4 PB-04: Registrar un pedido
+
+**Requerimiento relacionado:** PB-04 — Registrar pedido y datos de contacto.
+
+**Como** cliente de Moya’s Pizza,  
+**quiero** registrar mi pedido con mis datos de contacto,  
+**para** que el negocio reciba correctamente los productos que solicito y pueda comunicarse conmigo.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 8 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el cliente tiene un carrito válido, **cuando** continúa al registro del pedido, **entonces** el sistema muestra el resumen de productos y el formulario de datos de contacto.
+2. **Dado que** falta un dato obligatorio o un dato no cumple el formato acordado, **cuando** el cliente intenta confirmar, **entonces** el sistema identifica el campo que debe corregirse y no registra el pedido.
+3. **Dado que** el negocio recibe pedidos, el carrito y los datos son válidos y el cliente confirmó el total vigente, **cuando** confirma el envío, **entonces** el sistema guarda el pedido con un identificador, fecha, datos de contacto, productos, tamaños, cantidades, precios y total, y muestra la confirmación de recepción.
+4. **Dado que** el carrito está vacío o contiene una opción que ya no está disponible, **cuando** el cliente intenta registrar el pedido, **entonces** el sistema impide el registro e informa qué debe corregirse. Si cambió un precio, solicita revisar y confirmar el nuevo total antes de registrarlo.
+5. **Dado que** una confirmación ya está en proceso o fue registrada, **cuando** se repite el envío de esa misma operación, **entonces** el sistema evita crear un segundo pedido por duplicación del envío.
+6. **Dado que** no se logra guardar el pedido, **cuando** el sistema recibe el resultado de la operación, **entonces** informa el problema y no muestra una confirmación de recepción exitosa.
+
+**Conversación y notas**
+
+Depende de PB-03. Confirmar con el dueño los campos de contacto, sus formatos y los datos necesarios según la modalidad de entrega. PB-12 incorpora el método de pago y PB-13 controla el cierre temporal. La confirmación indica que el pedido fue registrado; no representa un pago realizado. La estimación considera las validaciones, la persistencia y la prevención de duplicados.
+
+#### 5.3.5 PB-05: Acceder al panel administrativo
+
+**Requerimiento relacionado:** PB-05 — Acceder al panel con autenticación.
+
+**Como** dueño de Moya’s Pizza,  
+**quiero** iniciar y cerrar sesión en el panel administrativo,  
+**para** proteger la gestión del negocio y sus datos frente a personas no autorizadas.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el dueño tiene credenciales válidas y permisos de administración, **cuando** inicia sesión, **entonces** el sistema le permite acceder al panel administrativo.
+2. **Dado que** las credenciales son incorrectas, **cuando** se intenta iniciar sesión, **entonces** el sistema rechaza el acceso y muestra un mensaje de error.
+3. **Dado que** una persona no tiene una sesión administrativa válida, **cuando** intenta acceder directamente a una ruta o ejecutar una operación administrativa, **entonces** el sistema bloquea el acceso a los datos y la operación.
+4. **Dado que** el dueño tiene una sesión iniciada, **cuando** cierra sesión, **entonces** el sistema finaliza el acceso y exige autenticarse nuevamente para consultar datos o realizar operaciones administrativas.
+5. **Dado que** una persona tiene una cuenta sin permisos administrativos, **cuando** intenta ingresar al panel, **entonces** el sistema deniega el acceso aunque sus credenciales sean válidas.
+
+**Conversación y notas**
+
+Confirmar quiénes tendrán acceso administrativo y cómo se habilitarán sus cuentas. Esta historia protege PB-06, PB-07, PB-08, PB-09, PB-10 y PB-13. No exige crear cuentas para que los clientes consulten el catálogo.
+
+#### 5.3.6 PB-06: Gestionar productos y precios
+
+**Requerimiento relacionado:** PB-06 — Crear y editar productos y precios.
+
+**Como** dueño de Moya’s Pizza,  
+**quiero** crear productos y actualizar sus datos y precios desde el panel,  
+**para** mantener el menú vigente sin depender del equipo de desarrollo para cada cambio.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el dueño inició sesión, **cuando** registra un producto con los datos obligatorios válidos, **entonces** el sistema guarda su nombre, imagen, opciones de tamaño cuando corresponda, precios y estado.
+2. **Dado que** un producto ya está registrado, **cuando** el dueño modifica sus datos y guarda cambios válidos, **entonces** el sistema conserva la actualización y la muestra al volver a consultar el producto.
+3. **Dado que** falta un dato obligatorio o se ingresa un precio negativo o no numérico, **cuando** el dueño intenta guardar, **entonces** el sistema identifica el error y no guarda esos cambios.
+4. **Dado que** se guardó una actualización de un producto activo, **cuando** un cliente vuelve a consultar el catálogo o su detalle, **entonces** el sistema muestra los datos y precios actualizados.
+5. **Dado que** el dueño cambia un producto a inactivo y guarda, **cuando** el cliente consulta las opciones disponibles, **entonces** el sistema deja de ofrecer ese producto; al reactivarlo, vuelve a mostrarlo.
+
+**Conversación y notas**
+
+Depende de PB-05 y se integra con PB-01 y PB-02. Confirmar los campos obligatorios y cómo se registran pizzas y combos. Los cambios del menú no deben modificar los precios que ya quedaron guardados en pedidos anteriores.
+
+#### 5.3.7 PB-07: Consultar pedidos entrantes
+
+**Requerimiento relacionado:** PB-07 — Consultar pedidos entrantes.
+
+**Como** dueño de Moya’s Pizza,  
+**quiero** consultar los pedidos que ingresan al sistema y sus detalles,  
+**para** organizar la atención y preparar correctamente lo que solicita cada cliente.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el dueño tiene una sesión válida y existen pedidos registrados, **cuando** abre la sección de pedidos, **entonces** el sistema muestra su identificador, fecha, estado y total.
+2. **Dado que** el dueño mantiene abierta la sección de pedidos y existe conexión, **cuando** un cliente registra un nuevo pedido, **entonces** el sistema lo incorpora al listado sin que el dueño tenga que recargar manualmente la página.
+3. **Dado que** el dueño selecciona un pedido, **cuando** abre su detalle, **entonces** el sistema muestra los datos de contacto, productos, tamaños, cantidades, precios, total y método de pago registrado.
+4. **Dado que** no hay pedidos registrados, **cuando** el dueño abre la sección, **entonces** el sistema muestra un mensaje indicando que no hay pedidos para consultar.
+5. **Dado que** se pierde la conexión necesaria para recibir actualizaciones, **cuando** el sistema detecta la interrupción, **entonces** informa que la información puede no estar actualizada; al restablecerse la conexión, sincroniza el listado sin duplicar pedidos.
+
+**Conversación y notas**
+
+Depende de PB-04 y PB-05, e incorpora el método declarado en PB-12. La actualización automática corresponde a la recepción en tiempo real prevista en la Semana 1. Confirmar con el dueño el orden de visualización y acordar una tolerancia de actualización para las pruebas. No se incluyen servicios externos de reparto.
+
+#### 5.3.8 PB-08: Actualizar el estado de los pedidos
+
+**Requerimiento relacionado:** PB-08 — Cambiar estado de pedidos.
+
+**Como** dueño de Moya’s Pizza,  
+**quiero** actualizar el estado de cada pedido conforme avanza su atención,  
+**para** controlar cuáles están pendientes, en preparación o entregados según el flujo acordado con el negocio.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 3 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el dueño consulta un pedido, **cuando** abre las opciones de cambio de estado, **entonces** el sistema muestra su estado actual y las transiciones permitidas por las reglas acordadas.
+2. **Dado que** el dueño selecciona una transición válida, **cuando** confirma el cambio, **entonces** el sistema guarda el nuevo estado y lo muestra en el listado y en el detalle del pedido.
+3. **Dado que** se guardó un cambio de estado, **cuando** se vuelve a consultar el pedido, **entonces** el sistema conserva el estado actualizado.
+4. **Dado que** se intenta una transición no permitida, **cuando** se solicita el cambio, **entonces** el sistema lo rechaza, conserva el estado anterior e informa el motivo.
+5. **Dado que** ocurre un error al guardar el cambio, **cuando** la operación falla, **entonces** el sistema informa el error y no presenta el nuevo estado como confirmado.
+
+**Conversación y notas**
+
+Depende de PB-04, PB-05 y PB-07. Acordar antes de implementar la lista definitiva de estados y sus transiciones; los estados mencionados en la descripción son una referencia del flujo. El seguimiento de esta historia es administrativo; no incorpora rastreo en un mapa.
+
+#### 5.3.9 PB-09: Consultar el historial de ventas
+
+**Requerimiento relacionado:** PB-09 — Consultar historial de ventas.
+
+**Como** dueño de Moya’s Pizza,  
+**quiero** consultar el historial de ventas por día o por rango de fechas,  
+**para** conocer la actividad del negocio y disponer de registros que apoyen mis decisiones.
+
+**Prioridad:** Media — P1, importante para la operación.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el dueño tiene una sesión válida y selecciona un rango de fechas válido, **cuando** consulta el historial, **entonces** el sistema lista los pedidos que cumplen la regla acordada para considerarse ventas dentro de ese rango, incluidas ambas fechas.
+2. **Dado que** la consulta contiene ventas, **cuando** se muestran los resultados, **entonces** cada registro incluye su identificador, fecha e importe, y el total del período coincide con la suma de los importes incluidos.
+3. **Dado que** un pedido no cumple la regla acordada para contabilizar una venta, **cuando** se calcula el total del período, **entonces** ese pedido no se suma al total de ventas.
+4. **Dado que** no hay ventas en el rango seleccionado, **cuando** el dueño consulta, **entonces** el sistema muestra un mensaje sin resultados y un total de cero.
+5. **Dado que** la fecha inicial es posterior a la fecha final, **cuando** el dueño intenta consultar, **entonces** el sistema solicita corregir el rango antes de ejecutar la consulta.
+
+**Conversación y notas**
+
+Depende de PB-04 y PB-05, y de los estados de PB-08 cuando determinen qué pedidos cuentan como venta. Acordar con el dueño la regla de contabilización y qué fecha del pedido se usará para el filtro. Los importes se obtienen del pedido registrado, no de los precios actuales del catálogo. No se presupone que todo pedido recibido sea una venta realizada.
+
+#### 5.3.10 PB-10: Gestionar promociones y descuentos
+
+**Requerimiento relacionado:** PB-10 — Gestionar promociones y descuentos.
+
+**Como** dueño de Moya’s Pizza,  
+**quiero** crear, modificar, activar y desactivar promociones y descuentos,  
+**para** comunicar ofertas vigentes y aplicar correctamente sus precios a las compras que correspondan.
+
+**Prioridad:** Media — P1, importante para la operación.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el dueño inició sesión, **cuando** guarda una promoción con productos, descuento y período de vigencia válidos, **entonces** el sistema registra la promoción y permite consultarla y editarla desde el panel.
+2. **Dado que** una promoción está activa y dentro de su vigencia, **cuando** un cliente consulta un producto al que aplica, **entonces** el sistema muestra la oferta y su precio aplicable.
+3. **Dado que** un producto cumple las condiciones de una promoción vigente, **cuando** se calcula su importe en el carrito y se confirma el pedido, **entonces** el sistema aplica el descuento acordado y guarda el precio resultante en el pedido.
+4. **Dado que** una promoción fue desactivada o está fuera de su vigencia, **cuando** el cliente consulta o confirma una nueva compra, **entonces** el sistema no aplica ese descuento. Si cambió el total que había revisado, solicita confirmarlo nuevamente.
+5. **Dado que** se ingresa un descuento negativo, uno que produciría un precio menor que cero o una fecha final anterior a la inicial, **cuando** el dueño intenta guardar, **entonces** el sistema rechaza esos datos e indica la corrección necesaria.
+
+**Conversación y notas**
+
+Depende de PB-05 y PB-06; se integra con PB-01, PB-02, PB-03 y PB-04. Acordar si los descuentos serán porcentuales, montos fijos u otra modalidad del alcance, y qué sucede si coinciden dos promociones. No se asume que sean acumulables. Los cambios posteriores no modifican pedidos ya registrados.
+
+#### 5.3.11 PB-11: Consultar el tiempo estimado de espera
+
+**Requerimiento relacionado:** PB-11 — Mostrar tiempo estimado de espera.
+
+**Como** cliente de Moya’s Pizza,  
+**quiero** consultar una estimación del tiempo de espera antes de confirmar mi pedido,  
+**para** decidir si ese tiempo se ajusta a mi disponibilidad.
+
+**Prioridad:** Media — P1, importante para la operación.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** existen datos de carga de cocina y reglas de cálculo validadas, **cuando** el cliente consulta la espera antes de confirmar su pedido, **entonces** el sistema calcula y muestra la estimación con su unidad de tiempo.
+2. **Dado que** se usa un conjunto de pedidos de prueba con un resultado esperado calculado según las reglas acordadas, **cuando** el sistema realiza la estimación, **entonces** el resultado coincide con ese valor esperado.
+3. **Dado que** cambió la carga de la cocina, **cuando** el cliente vuelve a consultar el tiempo, **entonces** el sistema utiliza la carga actual y aplica las reglas validadas para obtener la estimación.
+4. **Dado que** el sistema muestra un tiempo de espera, **cuando** el cliente lo consulta, **entonces** la interfaz lo identifica como estimado y no como una hora garantizada de entrega.
+5. **Dado que** faltan los datos necesarios o falla el cálculo, **cuando** el cliente consulta la espera, **entonces** el sistema informa que no puede calcularla en ese momento, sin mostrar un valor inventado ni cero como sustituto del error.
+
+**Conversación y notas**
+
+Depende de los pedidos de PB-04 y de sus estados en PB-08. El dueño debe validar los tiempos base, qué pedidos representan carga de cocina y las reglas de cálculo antes de cerrar la historia. La estimación no incluye seguimiento de repartidores ni incorpora una fórmula de espera no aprobada.
+
+#### 5.3.12 PB-12: Indicar el método de pago
+
+**Requerimiento relacionado:** PB-12 — Indicar método de pago sin cobrar en línea.
+
+**Como** cliente de Moya’s Pizza,  
+**quiero** indicar el método con el que pagaré al recibir mi pedido o retirarlo en el local,  
+**para** que el negocio conozca mi elección y pueda coordinar el cobro.
+
+**Prioridad:** Media — P1, importante para la operación.  
+**Estimación propuesta:** 2 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el cliente está completando su pedido, **cuando** consulta el campo de método de pago, **entonces** el sistema muestra únicamente las opciones aceptadas por el negocio.
+2. **Dado que** el cliente selecciona una opción válida, **cuando** registra el pedido, **entonces** el sistema guarda esa elección junto con el pedido y la muestra en su confirmación y en el detalle administrativo.
+3. **Dado que** el cliente no seleccionó una opción o envía una que no está permitida, **cuando** intenta confirmar el pedido, **entonces** el sistema solicita elegir un método válido antes de registrarlo.
+4. **Dado que** el cliente elige un método de pago, **cuando** confirma el pedido, **entonces** el sistema informa que el pago se realizará en el local o contra entrega y no ejecuta ningún cobro en línea.
+
+**Conversación y notas**
+
+Se integra con PB-04 y PB-07. Confirmar con el dueño la lista de métodos aceptados. La selección es informativa: no acredita que el pedido esté pagado, no requiere una pasarela y no solicita credenciales bancarias ni datos de tarjetas.
+
+#### 5.3.13 PB-13: Pausar la recepción de pedidos
+
+**Requerimiento relacionado:** PB-13 — Cerrar temporalmente el negocio.
+
+**Como** dueño de Moya’s Pizza,  
+**quiero** pausar y reactivar la recepción de pedidos desde el panel,  
+**para** evitar solicitudes nuevas cuando el negocio no puede atenderlas.
+
+**Prioridad:** Media — P1, importante para la operación.  
+**Estimación propuesta:** 3 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el dueño tiene una sesión válida, **cuando** activa el cierre temporal, **entonces** el sistema guarda el estado cerrado y muestra ese estado en el panel.
+2. **Dado que** el negocio está temporalmente cerrado, **cuando** un cliente ingresa al sitio o continúa con su pedido, **entonces** el sistema informa que no se reciben pedidos y bloquea su confirmación.
+3. **Dado que** un cliente tenía la página abierta antes del cierre, **cuando** intenta confirmar después de que se activó el cierre, **entonces** el sistema verifica el estado actual, rechaza el nuevo registro e informa el motivo.
+4. **Dado que** ya existían pedidos antes del cierre temporal, **cuando** se pausa la recepción, **entonces** el sistema conserva esos pedidos y permite al dueño continuar su gestión.
+5. **Dado que** el negocio está cerrado temporalmente, **cuando** el dueño reactiva la recepción, **entonces** el sistema guarda el estado abierto, retira el aviso de cierre y permite registrar nuevos pedidos válidos.
+
+**Conversación y notas**
+
+Depende de PB-05 y se integra con PB-04 y PB-07. Confirmar con el dueño el mensaje de cierre. El alcance es un control manual de recepción; no se añade programación automática de horarios.
+
+#### 5.3.14 PB-14: Utilizar el sitio desde un teléfono
+
+**Requerimiento relacionado:** PB-14 — Adaptar la interfaz a móviles.
+
+**Como** cliente de Moya’s Pizza,  
+**quiero** navegar por el sitio y completar mi pedido desde el teléfono,  
+**para** utilizar el servicio sin necesitar una computadora.
+
+**Prioridad:** Alta — P0, imprescindible para el flujo básico.  
+**Estimación propuesta:** 5 puntos de historia, utilizando la secuencia de Fibonacci.
+
+**Criterios de aceptación**
+
+1. **Dado que** el cliente abre el sitio en una pantalla móvil acordada para las pruebas, **cuando** navega por el catálogo, **entonces** los nombres, imágenes y precios se muestran sin superposiciones, recortes ni desplazamiento horizontal de la página.
+2. **Dado que** el cliente consulta una pizza desde el teléfono, **cuando** abre su detalle y selecciona un tamaño, **entonces** puede leer las opciones, activar los controles táctiles y cerrar la vista sin perder acceso a la navegación.
+3. **Dado que** el carrito está disponible, **cuando** el cliente modifica cantidades o elimina productos desde el teléfono, **entonces** puede completar las acciones y visualizar los subtotales y el total actualizados.
+4. **Dado que** el formulario de pedidos está disponible, **cuando** el cliente lo completa desde el teléfono, **entonces** los campos, mensajes de validación y botón de confirmación son visibles y utilizables, incluso al abrir el teclado.
+5. **Dado que** el cliente completa un pedido válido desde un dispositivo y navegador móviles acordados, **cuando** confirma el envío, **entonces** puede ver la confirmación de registro sin elementos ocultos o superpuestos.
+
+**Conversación y notas**
+
+Se verifica junto con PB-01, PB-02, PB-03, PB-04 y PB-12. Acordar los tamaños de pantalla, dispositivos y navegadores de prueba. Según la planificación de la Semana 4, el Sprint 1 desarrolla la base móvil del catálogo; las verificaciones del carrito y los formularios se completan cuando esos componentes estén disponibles. Probar solo el catálogo no demuestra que toda esta historia esté terminada.
+
+---
+
 
 ## Próximas semanas
 
