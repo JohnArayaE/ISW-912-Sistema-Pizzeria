@@ -511,7 +511,7 @@ Al finalizar cada Sprint se demostrará el incremento, se registrará la retroal
 Se desarrollan las historias de usuario de los **14 requerimientos del Product Backlog** de la [Semana 4](#42-product-backlog-inicial), conservando sus identificadores y prioridades. Cada historia presenta título, requerimiento relacionado, descripción **Como / Quiero / Para**, prioridad, estimación, criterios de aceptación **Dado que / Cuando / Entonces** y notas para la conversación con el equipo y el dueño.
 
 - **Prioridad:** P0 = alta, imprescindible para el flujo básico; P1 = media, importante para la operación. Estos niveles conservan el significado definido en la Semana 4.
-- **Estimación:** se propone utilizar puntos de historia de la secuencia de Fibonacci **1, 2, 3, 5, 8…**, considerando esfuerzo, complejidad e incertidumbre. Los valores son propuestas para acordar entre John y Ryan; no equivalen a horas ni a días.
+- **Estimación:** se propone utilizar puntos de historia de la secuencia de Fibonacci **1, 2, 3, 5, 8…**, considerando esfuerzo, complejidad e incertidumbre. Los valores son propuestas para acordar entre nosotros según lo visto en clase y comprendiendo el como funciona la secuencia de Finonacci.
 - **Estado:** las historias y sus criterios constituyen un refinamiento propuesto. No representan funcionalidades implementadas o aprobadas por el dueño. Las reglas comerciales pendientes se indican en las notas de cada historia.
 - **Calidad:** para considerar terminada una historia deben cumplirse sus criterios de aceptación y la [Definition of Done](#46-definition-of-done-dod).
 
@@ -864,3 +864,4 @@ Se verifica junto con PB-01, PB-02, PB-03, PB-04 y PB-12. Acordar los tamaños d
 ## Próximas semanas
 
 Las siguientes entregas se incorporarán a este mismo README, con una sección independiente por semana y sus respectivos enlaces en la tabla de contenido.
+:)
