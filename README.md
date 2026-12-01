@@ -57,6 +57,7 @@
   - [Cronograma de las diez semanas](#62-cronograma-de-las-diez-semanas)
   - [Puntos, capacidad y costo por Sprint](#63-puntos-capacidad-y-costo-por-sprint)
   - [Seguimiento de puntos y gasto](#64-seguimiento-de-puntos-y-gasto)
+  - [Costo del equipo de desarrollo](#65-costo-del-equipo-de-desarrollo)
 - [Semana 7: Calidad, equipo y comunicaciones](#semana-7-calidad-equipo-y-comunicaciones)
   - [Plan de comunicaciones](#71-plan-de-comunicaciones)
   - [Revisiones por Sprint y escalamiento](#72-revisiones-por-sprint-y-escalamiento)
@@ -70,6 +71,16 @@
   - [Acciones vinculadas al Sprint Backlog](#86-acciones-vinculadas-al-sprint-backlog)
   - [Adquisiciones y dependencias de terceros](#87-adquisiciones-y-dependencias-de-terceros)
   - [Seguimiento e historial de cambios](#88-seguimiento-e-historial-de-cambios)
+- [Semana 9: Funciones, responsabilidades y equipo del proyecto](#semana-9-funciones-responsabilidades-y-equipo-del-proyecto)
+  - [Acta de Sprint Review · Sprint 3](#91-acta-de-sprint-review--sprint-3)
+  - [Acta de Sprint Retrospective · Sprint 3](#92-acta-de-sprint-retrospective--sprint-3)
+  - [Matriz de responsabilidades (RACI)](#93-matriz-de-responsabilidades-raci)
+- [Semana 10: Liderazgo, toma de decisiones y manejo de conflictos](#semana-10-liderazgo-toma-de-decisiones-y-manejo-de-conflictos)
+  - [Registro de Solicitudes de Cambio](#101-registro-de-solicitudes-de-cambio)
+  - [Working Agreements](#102-working-agreements)
+  - [Registro de decisiones](#103-registro-de-decisiones)
+  - [Evidencias del proyecto](#104-evidencias-del-proyecto)
+  - [Preparación de la entrega final](#105-preparación-de-la-entrega-final)
 - [Bitácora de cambios](#bitácora-de-cambios)
 
 ---
@@ -443,16 +454,16 @@ El cierre de PB-14 se planifica para S3, cuando pueda probarse la compra complet
 
 ### 4.5 Sprint Backlogs y tareas
 
-El plan comprende 44 tareas. El responsable coordina su ejecución y ambos integrantes pueden colaborar. Las tablas muestran el estado de cada tarea al **11/11/2026**, segunda semana del Sprint 4.
+El plan comprende 44 tareas. El responsable coordina su ejecución y ambos integrantes pueden colaborar. Las tablas muestran el estado de cada tarea al **30/11/2026**, segunda semana del Sprint 5.
 
 | Sprint | Tareas | Terminadas | En revisión | En proceso | Pendientes | Estado del Sprint |
 |---|:---:|:---:|:---:|:---:|:---:|---|
 | Sprint 1 | 8 | 8 | 0 | 0 | 0 | Cerrado el 06/10/2026 |
 | Sprint 2 | 8 | 8 | 0 | 0 | 0 | Cerrado el 20/10/2026 |
 | Sprint 3 | 9 | 9 | 0 | 0 | 0 | Cerrado el 03/11/2026 |
-| Sprint 4 | 9 | 3 | 1 | 2 | 3 | En curso hasta el 17/11/2026 |
-| Sprint 5 | 10 | 0 | 0 | 0 | 10 | Inicia el 18/11/2026 |
-| **Total** | **44** | **28** | **1** | **2** | **13** | |
+| Sprint 4 | 9 | 9 | 0 | 0 | 0 | Cerrado el 17/11/2026 |
+| Sprint 5 | 10 | 7 | 1 | 1 | 1 | En curso hasta el 01/12/2026 |
+| **Total** | **44** | **41** | **1** | **1** | **1** | |
 
 #### 4.5.1 Sprint 1 — Semanas 1 y 2
 
@@ -517,12 +528,12 @@ El plan comprende 44 tareas. El responsable coordina su ejecución y ambos integ
 | S4-01 | PB-07/12 | Construir el listado de pedidos con actualización automática y mostrar el método de pago en el detalle | John | Terminada |
 | S4-02 | PB-08 | Acordar estados y transiciones válidas con el dueño | Ryan | Terminada |
 | S4-03 | PB-08 | Implementar actualización y persistencia de estados | John | Terminada |
-| S4-04 | PB-10 | Diseñar gestión de promociones y descuentos | Ryan | En revisión |
-| S4-05 | PB-10 | Implementar activación, vigencia y aplicación de promociones | John | En proceso |
-| S4-06 | PB-13 | Implementar estado abierto/cerrado del negocio | John | Pendiente |
-| S4-07 | PB-13 | Informar cierre al cliente y bloquear pedidos nuevos | Ryan | En proceso |
-| S4-08 | PB-07/08/10/12/13 | Probar recepción del pedido y su método de pago, estados, permisos, descuentos y bloqueo de pedidos | Ambos | Pendiente |
-| S4-09 | Transversal | Documentar y demostrar la operación del panel | Ambos | Pendiente |
+| S4-04 | PB-10 | Diseñar gestión de promociones y descuentos | Ryan | Terminada |
+| S4-05 | PB-10 | Implementar activación, vigencia y aplicación de promociones | John | Terminada |
+| S4-06 | PB-13 | Implementar estado abierto/cerrado del negocio | John | Terminada |
+| S4-07 | PB-13 | Informar cierre al cliente y bloquear pedidos nuevos | Ryan | Terminada |
+| S4-08 | PB-07/08/10/12/13 | Probar recepción del pedido y su método de pago, estados, permisos, descuentos y bloqueo de pedidos | Ambos | Terminada |
+| S4-09 | Transversal | Documentar y demostrar la operación del panel | Ambos | Terminada |
 
 #### 4.5.5 Sprint 5 — Semanas 9 y 10
 
@@ -532,15 +543,15 @@ El plan comprende 44 tareas. El responsable coordina su ejecución y ambos integ
 
 | Tarea | PB | Actividad | Responsable | Estado |
 |---|---|---|---|---|
-| S5-01 | PB-09 | Definir con el dueño qué pedidos cuentan como venta y cómo calcular totales | Ryan | Pendiente |
-| S5-02 | PB-09 | Implementar consultas de historial y filtro por fechas | John | Pendiente |
-| S5-03 | PB-09 | Construir interfaz del historial y totales de ventas | Ryan | Pendiente |
-| S5-04 | PB-11 | Acordar reglas de estimación según carga de cocina | Ryan | Pendiente |
-| S5-05 | PB-11 | Implementar cálculo y presentación de espera estimada | John | Pendiente |
-| S5-06 | Transversal | Ejecutar pruebas integrales de catálogo, carrito, pedidos y panel | Ambos | Pendiente |
-| S5-07 | Transversal | Revisar controles de acceso, manejo de datos y límites de servicios gratuitos | John | Pendiente |
-| S5-08 | Transversal | Corregir defectos detectados y verificar regresiones | Ambos | Pendiente |
-| S5-09 | Transversal | Preparar despliegue, configuración y documentación de uso, y verificar el costo y la vigencia del dominio | John | Pendiente |
+| S5-01 | PB-09 | Definir con el dueño qué pedidos cuentan como venta y cómo calcular totales | Ryan | Terminada |
+| S5-02 | PB-09 | Implementar consultas de historial y filtro por fechas | John | Terminada |
+| S5-03 | PB-09 | Construir interfaz del historial y totales de ventas | Ryan | Terminada |
+| S5-04 | PB-11 | Acordar reglas de estimación según carga de cocina | Ryan | Terminada |
+| S5-05 | PB-11 | Implementar cálculo y presentación de espera estimada | John | Terminada |
+| S5-06 | Transversal | Ejecutar pruebas integrales de catálogo, carrito, pedidos y panel | Ambos | Terminada |
+| S5-07 | Transversal | Revisar controles de acceso, manejo de datos y límites de servicios gratuitos | John | Terminada |
+| S5-08 | Transversal | Corregir defectos detectados y verificar regresiones | Ambos | En proceso |
+| S5-09 | Transversal | Preparar despliegue, configuración y documentación de uso, y verificar el costo y la vigencia del dominio | John | En revisión |
 | S5-10 | Transversal | Presentar demostración final y registrar observaciones del dueño | Ambos | Pendiente |
 
 ### 4.6 Definition of Done (DoD)
@@ -560,7 +571,7 @@ Una historia está **Terminada (Done)** cuando cumple sus criterios de aceptaci�
 
 Los **criterios de aceptación** son específicos de cada historia y figuran en las [historias de usuario](#53-historias-de-usuario); la **DoD** es el estándar de calidad común a todos los incrementos. La Sprint Review recoge la validación comercial del dueño, sin reemplazar las verificaciones técnicas de la DoD.
 
-**DoD v1.0 · Acordada por el equipo.** Las reglas de cálculo se comprueban con pruebas unitarias, el guardado y los permisos con pruebas de integración, y el recorrido del cliente con una prueba manual en el entorno acordado. John, como Scrum Master y Developer, y Ryan, como Product Owner y Developer, acordaron esta versión antes de iniciar el Sprint 1. Para cerrar cada historia, el registro de pruebas identificará el criterio, el resultado y la revisión del otro integrante.
+**DoD v1.0 · Acordada por el equipo.** Las reglas de cálculo se comprueban con pruebas unitarias, el guardado y los permisos con pruebas de integración, y el recorrido del cliente con una prueba manual en el entorno acordado. John, como Scrum Master y Developer, y Ryan, como Product Owner y Developer, acordaron esta versión. Para cerrar cada historia, el registro de pruebas identificará el criterio, el resultado y la revisión del otro integrante.
 
 ### 4.7 Seguimiento y control de cambios
 
@@ -1022,7 +1033,7 @@ El rango de **4 a 7 Sprints** muestra cómo variaría el plazo según la capacid
 
 **Presupuesto de caja.** En S5 se presupuestan **US$16,18** para el primer año del dominio de Moya's Pizza en Namecheap: US$15,98 de registro de un dominio .com, según la tarifa vigente desde el 1 de noviembre de 2026, más US$0,20 de tarifa ICANN. La renovación anual posterior se estima en US$20,18 (US$19,98 más la tarifa ICANN). El desembolso corresponde al período en que se registre o renueve el dominio. Firebase, Cloudinary y Cloudflare se estiman en US$0 mientras el uso permanezca dentro de los planes gratuitos. El riesgo R-01 cubre sus cuotas y condiciones.
 
-John y Ryan aportan el trabajo de desarrollo como parte del curso. El presupuesto de caja contempla el dominio y los servicios tecnológicos, sin honorarios para los estudiantes.
+El presupuesto de caja contempla el dominio y los servicios tecnológicos. El costo del trabajo de John y Ryan se detalla en la [sección 6.5](#65-costo-del-equipo-de-desarrollo).
 
 ### 6.4 Seguimiento de puntos y gasto
 
@@ -1034,7 +1045,7 @@ El *burndown* del proyecto parte de **62 puntos pendientes**. Al cerrar cada Spr
 | S1 · 06/10 | 56 | 6 | 56 | 0 | 0 |
 | S2 · 20/10 | 46 | 10 | 46 | 0 | 0 |
 | S3 · 03/11 | 28 | 18 | 28 | 0 | 0 |
-| S4 · 17/11 | 10 | — | — | 0 | — |
+| S4 · 17/11 | 10 | 18 | 10 | 0 | 0 |
 | S5 · 01/12 | 0 | — | — | 16,18 | — |
 
 ```mermaid
@@ -1045,9 +1056,131 @@ xychart-beta
     line [62, 56, 46, 28, 10, 0]
 ```
 
-**Velocidad medida.** Los Sprints 1, 2 y 3 cerraron 6, 10 y 18 puntos, respectivamente, con un índice de desempeño del cronograma (SPI = puntos terminados ÷ puntos de cierre previsto) de 1,0 en cada corte. La velocidad promedio es de **11,3 puntos por Sprint**. Para completar los 28 puntos restantes en los Sprints 4 y 5 se requieren 14 puntos por Sprint, por encima del promedio observado; por ello, R-05 se mantiene con prioridad alta y Ryan revisará con el dueño el orden de las historias P1 del Sprint 5 durante su planificación.
+**Velocidad medida.** Los Sprints 1 a 4 cerraron 6, 10, 18 y 18 puntos, respectivamente, con un índice de desempeño del cronograma (SPI = puntos terminados ÷ puntos de cierre previsto) de 1,0 en cada corte. La velocidad promedio es de **13 puntos por Sprint**. Los 10 puntos restantes corresponden a PB-09 y PB-11, planificados para el Sprint 5, y quedan por debajo de la velocidad promedio observada.
 
 El símbolo **—** indica un dato sin registrar. Al cierre de cada Sprint, el equipo recalculará el pronóstico con los puntos pendientes y la velocidad observada. Con varias mediciones, las velocidades mínima y máxima permitirán estimar un rango.
+
+### 6.5 Costo del equipo de desarrollo
+
+Para dimensionar el costo real del trabajo se asigna un **pago de referencia** a cada desarrollador. Es un valor ficticio con fines de planificación: el proyecto se desarrolla como trabajo académico y no genera pagos a los estudiantes.
+
+#### 6.5.1 Bases de cálculo
+
+| Elemento | Valor | Criterio |
+|---|---|---|
+| Tarifa por hora | ₡2 766,99 | Salario mínimo mensual de Bachiller Universitario 2026 (₡664 078,07, Decreto N.° 45303-MTSS), dividido entre 30 días y 8 horas. |
+| Dedicación por desarrollador | 10 horas por semana · 20 horas por Sprint | Disponibilidad acordada por John y Ryan junto con sus demás cursos. |
+| Capacidad del equipo | 40 horas por Sprint · 200 horas en el release | 2 desarrolladores × 20 horas × 5 Sprints. |
+| Tarifa por rol | Igual para ambos | Los dos trabajan como Developers; los roles de Scrum Master y Product Owner forman parte de su dedicación. |
+| Reserva de contingencia | 10 % del costo del equipo | Cubre retrabajo o tiempo adicional por riesgos conocidos, como R-05. |
+
+#### 6.5.2 Pago por desarrollador y por Sprint
+
+| Sprint | Fechas de 2026 | John · horas | John · pago | Ryan · horas | Ryan · pago | Total del Sprint |
+|---|---|---:|---:|---:|---:|---:|
+| Sprint 1 | 23/09–06/10 | 20 | ₡55 339,80 | 20 | ₡55 339,80 | ₡110 679,60 |
+| Sprint 2 | 07/10–20/10 | 20 | ₡55 339,80 | 20 | ₡55 339,80 | ₡110 679,60 |
+| Sprint 3 | 21/10–03/11 | 20 | ₡55 339,80 | 20 | ₡55 339,80 | ₡110 679,60 |
+| Sprint 4 | 04/11–17/11 | 20 | ₡55 339,80 | 20 | ₡55 339,80 | ₡110 679,60 |
+| Sprint 5 | 18/11–01/12 | 20 | ₡55 339,80 | 20 | ₡55 339,80 | ₡110 679,60 |
+| **Total** | | **100** | **₡276 699,00** | **100** | **₡276 699,00** | **₡553 398,00** |
+
+| Concepto | Monto |
+|---|---:|
+| Pago del equipo de desarrollo (200 horas) | ₡553 398,00 |
+| Reserva de contingencia (10 %) | ₡55 339,80 |
+| **Presupuesto de personal del release** | **₡608 737,80** |
+| Dominio .com, primer año (presupuesto de caja de la sección 6.3) | US$16,18 |
+
+#### 6.5.3 Costo por tarea
+
+Las horas de cada tarea se distribuyen según su complejidad y su responsable; las tareas compartidas reparten las horas entre ambos. El costo de cada tarea equivale a sus horas multiplicadas por la tarifa por hora.
+
+**Sprint 1 · 23/09–06/10/2026**
+
+| Tarea | Historia | Actividad | Responsable | Horas John | Horas Ryan | Costo |
+|---|---|---|---|---:|---:|---:|
+| S1-01 | Transversal | Confirmar requisitos del catálogo y recopilar menú, tamaños y precios | Ryan | 0 | 4 | ₡11 067,96 |
+| S1-02 | Transversal | Configurar repositorio, estructura del proyecto y entorno de desarrollo | John | 4 | 0 | ₡11 067,96 |
+| S1-03 | PB-01 | Diseñar modelo de datos y carga inicial de productos | John | 5 | 0 | ₡13 834,95 |
+| S1-04 | PB-01 | Implementar consulta y listado de productos activos | John | 6 | 0 | ₡16 601,94 |
+| S1-05 | PB-02 | Construir vista de detalles, tamaños y precios | Ryan | 0 | 6 | ₡16 601,94 |
+| S1-06 | PB-14 | Adaptar navegación y catálogo a pantallas móviles | Ryan | 0 | 5 | ₡13 834,95 |
+| S1-07 | PB-01/02/14 | Probar catálogo, datos y visualización móvil; corregir defectos | Ambos | 3 | 3 | ₡16 601,94 |
+| S1-08 | Transversal | Documentar el incremento y demostrarlo al dueño | Ambos | 2 | 2 | ₡11 067,96 |
+| **Subtotal** | | | | **20** | **20** | **₡110 679,60** |
+
+**Sprint 2 · 07/10–20/10/2026**
+
+| Tarea | Historia | Actividad | Responsable | Horas John | Horas Ryan | Costo |
+|---|---|---|---|---:|---:|---:|
+| S2-01 | PB-05 | Definir permisos y flujo de acceso administrativo | Ryan | 0 | 4 | ₡11 067,96 |
+| S2-02 | PB-05 | Implementar inicio y cierre de sesión | John | 6 | 0 | ₡16 601,94 |
+| S2-03 | PB-05 | Proteger rutas y operaciones administrativas | John | 5 | 0 | ₡13 834,95 |
+| S2-04 | PB-06 | Diseñar formularios de alta y edición de productos | Ryan | 0 | 6 | ₡16 601,94 |
+| S2-05 | PB-06 | Implementar persistencia y validación de productos y precios | John | 5 | 0 | ₡13 834,95 |
+| S2-06 | PB-06 | Reflejar cambios del panel en el catálogo público | Ryan | 0 | 6 | ₡16 601,94 |
+| S2-07 | PB-05/06 | Probar permisos, formularios, errores y actualización de datos | Ambos | 2 | 2 | ₡11 067,96 |
+| S2-08 | Transversal | Documentar y presentar el incremento para validación | Ambos | 2 | 2 | ₡11 067,96 |
+| **Subtotal** | | | | **20** | **20** | **₡110 679,60** |
+
+**Sprint 3 · 21/10–03/11/2026**
+
+| Tarea | Historia | Actividad | Responsable | Horas John | Horas Ryan | Costo |
+|---|---|---|---|---:|---:|---:|
+| S3-01 | PB-03/04 | Definir datos y reglas del pedido con el dueño | Ryan | 0 | 3 | ₡8 300,97 |
+| S3-02 | PB-03 | Implementar selección de productos y tamaños en el carrito | Ryan | 0 | 5 | ₡13 834,95 |
+| S3-03 | PB-03 | Implementar cambio de cantidades, eliminación y cálculo del total | John | 5 | 0 | ₡13 834,95 |
+| S3-04 | PB-04 | Diseñar formulario de contacto y validaciones | Ryan | 0 | 5 | ₡13 834,95 |
+| S3-05 | PB-04 | Crear estructura de pedidos y persistencia de sus detalles | John | 6 | 0 | ₡16 601,94 |
+| S3-06 | PB-12 | Guardar el método de pago elegido y mostrarlo en la confirmación del pedido | Ryan | 0 | 3 | ₡8 300,97 |
+| S3-07 | PB-04 | Implementar confirmación y prevención de envíos duplicados | John | 5 | 0 | ₡13 834,95 |
+| S3-08 | PB-03/04/12/14 | Probar totales, validaciones, envío duplicado y compra completa desde el teléfono | Ambos | 2 | 2 | ₡11 067,96 |
+| S3-09 | Transversal | Documentar y demostrar el flujo completo de compra | Ambos | 2 | 2 | ₡11 067,96 |
+| **Subtotal** | | | | **20** | **20** | **₡110 679,60** |
+
+**Sprint 4 · 04/11–17/11/2026**
+
+| Tarea | Historia | Actividad | Responsable | Horas John | Horas Ryan | Costo |
+|---|---|---|---|---:|---:|---:|
+| S4-01 | PB-07/12 | Construir el listado de pedidos con actualización automática y mostrar el método de pago en el detalle | John | 6 | 0 | ₡16 601,94 |
+| S4-02 | PB-08 | Acordar estados y transiciones válidas con el dueño | Ryan | 0 | 3 | ₡8 300,97 |
+| S4-03 | PB-08 | Implementar actualización y persistencia de estados | John | 4 | 0 | ₡11 067,96 |
+| S4-04 | PB-10 | Diseñar gestión de promociones y descuentos | Ryan | 0 | 5 | ₡13 834,95 |
+| S4-05 | PB-10 | Implementar activación, vigencia y aplicación de promociones | John | 4 | 0 | ₡11 067,96 |
+| S4-06 | PB-13 | Implementar estado abierto/cerrado del negocio | John | 2 | 0 | ₡5 533,98 |
+| S4-07 | PB-13 | Informar cierre al cliente y bloquear pedidos nuevos | Ryan | 0 | 6 | ₡16 601,94 |
+| S4-08 | PB-07/08/10/12/13 | Probar recepción del pedido y su método de pago, estados, permisos, descuentos y bloqueo de pedidos | Ambos | 2 | 3 | ₡13 834,95 |
+| S4-09 | Transversal | Documentar y demostrar la operación del panel | Ambos | 2 | 3 | ₡13 834,95 |
+| **Subtotal** | | | | **20** | **20** | **₡110 679,60** |
+
+**Sprint 5 · 18/11–01/12/2026**
+
+| Tarea | Historia | Actividad | Responsable | Horas John | Horas Ryan | Costo |
+|---|---|---|---|---:|---:|---:|
+| S5-01 | PB-09 | Definir con el dueño qué pedidos cuentan como venta y cómo calcular totales | Ryan | 0 | 3 | ₡8 300,97 |
+| S5-02 | PB-09 | Implementar consultas de historial y filtro por fechas | John | 5 | 0 | ₡13 834,95 |
+| S5-03 | PB-09 | Construir interfaz del historial y totales de ventas | Ryan | 0 | 6 | ₡16 601,94 |
+| S5-04 | PB-11 | Acordar reglas de estimación según carga de cocina | Ryan | 0 | 3 | ₡8 300,97 |
+| S5-05 | PB-11 | Implementar cálculo y presentación de espera estimada | John | 5 | 0 | ₡13 834,95 |
+| S5-06 | Transversal | Ejecutar pruebas integrales de catálogo, carrito, pedidos y panel | Ambos | 2 | 3 | ₡13 834,95 |
+| S5-07 | Transversal | Revisar controles de acceso, manejo de datos y límites de servicios gratuitos | John | 2 | 0 | ₡5 533,98 |
+| S5-08 | Transversal | Corregir defectos detectados y verificar regresiones | Ambos | 2 | 3 | ₡13 834,95 |
+| S5-09 | Transversal | Preparar despliegue, configuración y documentación de uso, y verificar el costo y la vigencia del dominio | John | 3 | 0 | ₡8 300,97 |
+| S5-10 | Transversal | Presentar demostración final y registrar observaciones del dueño | Ambos | 1 | 2 | ₡8 300,97 |
+| **Subtotal** | | | | **20** | **20** | **₡110 679,60** |
+
+#### 6.5.4 Seguimiento del costo de personal
+
+| Corte | Costo previsto acumulado | Costo real acumulado |
+|---|---:|---:|
+| S1 · 06/10 | ₡110 679,60 | ₡110 679,60 |
+| S2 · 20/10 | ₡221 359,20 | ₡221 359,20 |
+| S3 · 03/11 | ₡332 038,80 | ₡332 038,80 |
+| S4 · 17/11 | ₡442 718,40 | ₡442 718,40 |
+| S5 · 01/12 | ₡553 398,00 | — |
+
+El costo real se registra al cierre de cada Sprint con las horas efectivamente dedicadas por cada desarrollador. En los Sprints 1 a 4 las horas reales coincidieron con las 20 horas previstas por integrante.
 
 ---
 
@@ -1113,15 +1246,13 @@ El tablero tiene las cuatro columnas de la tabla siguiente, con su límite WIP i
 
 La prueba móvil de PB-14 comienza con el catálogo en S1-07 y concluye con el registro del pedido en S3-08.
 
-**Estado del tablero en el Sprint 4 al 11/11/2026.**
+**Estado del tablero en el Sprint 5 al 30/11/2026.**
 
 | Historia o grupo | Pendiente | En proceso · máx. 2 | En revisión · máx. 1 | Terminada |
 |---|---|---|---|---|
-| PB-07 · Pedidos entrantes | — | — | — | S4-01 Listado y detalle con método de pago · John |
-| PB-08 · Estados | — | — | — | S4-02 Estados y transiciones · Ryan<br>S4-03 Persistencia de estados · John |
-| PB-10 · Promociones | — | S4-05 Activación, vigencia y aplicación · John | S4-04 Diseño de promociones · Ryan | — |
-| PB-13 · Pausa de pedidos | S4-06 Estado abierto/cerrado · John | S4-07 Aviso de cierre y bloqueo · Ryan | — | — |
-| Pruebas y revisión del incremento | S4-08 Pruebas del panel · Ambos<br>S4-09 Documentación y demo · Ambos | — | — | — |
+| PB-09 · Historial de ventas | — | — | — | S5-01 Regla de venta · Ryan<br>S5-02 Consultas y filtro por fechas · John<br>S5-03 Interfaz y totales · Ryan |
+| PB-11 · Espera estimada | — | — | — | S5-04 Reglas de estimación · Ryan<br>S5-05 Cálculo y presentación · John |
+| Pruebas, despliegue y cierre | S5-10 Demostración final · Ambos | S5-08 Corrección de defectos y regresiones · Ambos | S5-09 Despliegue y documentación de uso · John | S5-06 Pruebas integrales · Ambos<br>S5-07 Accesos, datos y límites de servicios · John |
 
 ---
 
@@ -1234,6 +1365,184 @@ El equipo desarrollará el catálogo, el carrito, el registro de pedidos y el pa
 
 ---
 
+## Semana 9: Funciones, responsabilidades y equipo del proyecto
+
+### 9.1 Acta de Sprint Review · Sprint 3
+
+| Elemento | Registro |
+|---|---|
+| Fecha y duración | Martes 03/11/2026 · 50 minutos |
+| Modalidad | Demostración presencial en el local de Moya's Pizza |
+| Asistentes del equipo Scrum | Ryan Eliecer Vega Solano (Product Owner y Developer) y John Alejandro Araya Echeverría (Scrum Master y Developer) |
+| Interesados | Dueño de Moya's Pizza y dos clientes de prueba |
+| Sprint Goal | Permitir que el cliente registre un pedido completo desde el teléfono, sin pago en línea. |
+| ¿Se cumplió? | Sí. El pedido se registró de extremo a extremo con carrito, datos de contacto, método de pago y confirmación. |
+
+**Historias mostradas**
+
+| Historia | Qué se mostró | ¿Cumple la DoD? |
+|---|---|---|
+| PB-03 · Administrar el carrito | Agregar, cambiar cantidades y eliminar productos con recálculo del total. | Sí, se cierra en S3. |
+| PB-04 · Registrar un pedido | Formulario de contacto, validaciones, confirmación y prevención de envíos duplicados. | Sí, se cierra en S3. |
+| PB-14 · Uso desde un teléfono | Compra completa desde el teléfono, incluido el formulario con el teclado abierto. | Sí, se cierra en S3 con S1-07 y S3-08. |
+| PB-12 · Indicar el método de pago | Selección del método y su aparición en la confirmación del pedido. | Parcial, según lo planificado: se cierra en S4, cuando el método pueda consultarse en el panel. |
+
+**Retroalimentación de los interesados**
+
+| Interesado | Observación | Resultado |
+|---|---|---|
+| Dueño | Solicita que SINPE Móvil aparezca como método de pago informativo, además de efectivo. | Se registra como CR-01 en la [Semana 10](#101-registro-de-solicitudes-de-cambio). |
+| Dueño | Confirma que el resumen del pedido muestra la información que necesita la cocina. | Sin cambios. |
+| Clientes de prueba | Completaron el pedido desde el teléfono sin ayuda. | Sin cambios. |
+
+**Cambios al Product Backlog acordados.** Se mantiene el orden del backlog refinado. CR-01 se incorpora a PB-12 en el Sprint 4 sin modificar su estimación.
+
+**Estado del release.** Al cierre del Sprint 3 se completaron 34 de 62 puntos (55 %), conforme al [Cronograma de Entregas](#62-cronograma-de-las-diez-semanas), con un SPI de 1,0.
+
+### 9.2 Acta de Sprint Retrospective · Sprint 3
+
+| Elemento | Registro |
+|---|---|
+| Fecha y duración | Martes 03/11/2026 · 40 minutos, después de la Sprint Review |
+| Participantes | John (facilitador como Scrum Master) y Ryan |
+| Formato | Start / Stop / Continue |
+| Seguimiento del Sprint anterior | Primera retrospectiva documentada en el expediente; no hay acciones previas registradas. |
+
+| Categoría | Observación | Evidencia |
+|---|---|---|
+| Continue | Revisar cada cambio por el otro integrante antes de integrarlo. | Las 9 tareas del Sprint 3 pasaron por la columna «En revisión». |
+| Continue | Probar desde el teléfono dentro del mismo Sprint. | S3-08 permitió cerrar PB-14 en el Sprint 3. |
+| Stop | Esperar respuestas del dueño por mensajes sueltos. | S3-01 esperó tres días la confirmación de los datos del pedido. |
+| Start | Atender las revisiones pendientes antes de iniciar otra tarea. | Dos tareas permanecieron más de un día en «En revisión». |
+
+**Acciones de mejora para el Sprint 4**
+
+| ID | Acción | Dueño | Fecha | Verificación |
+|---|---|---|---|---|
+| A-01 | Enviar por escrito al dueño las consultas pendientes un día antes de la reunión semanal. | Ryan | Desde el 04/11/2026 | Mensaje enviado antes de cada reunión semanal del Sprint 4. |
+| A-02 | Revisar los cambios en «En revisión» en menos de 24 horas. | John | Desde el 04/11/2026 | Ninguna tarjeta del Sprint 4 permanece más de un día en «En revisión». |
+
+Ambas acciones se incorporaron al tablero del Sprint 4 y se revisaron en su Retrospective del 17/11/2026, donde se dieron por cumplidas. A-02 pasó a formar parte de los [Working Agreements](#102-working-agreements).
+
+### 9.3 Matriz de responsabilidades (RACI)
+
+La matriz aclara quién responde por cada actividad del proyecto. Se complementa con el [Plan de comunicaciones](#71-plan-de-comunicaciones) y con los [Working Agreements](#102-working-agreements).
+
+**R** = realiza el trabajo · **A** = responde por el resultado (una sola persona o rol por actividad) · **C** = se le consulta · **I** = se le informa.
+
+| Actividad | Product Owner (Ryan) | Scrum Master (John) | Developers (John y Ryan) | Dueño de Moya's Pizza | Docentes del curso |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Definir el Product Goal y ordenar el Product Backlog | A / R | C | C | C | I |
+| Validar las reglas del negocio (precios, estados, ventas, espera) | A / R | I | C | C | — |
+| Estimar las historias de usuario | C | C | A / R | — | I |
+| Definir y cumplir la Definition of Done | C | C | A / R | — | I |
+| Planificar el Sprint y su Sprint Backlog | C | C | A / R | — | — |
+| Facilitar los eventos de Scrum | C | A / R | C | — | — |
+| Remover impedimentos | C | A / R | C | — | — |
+| Mantener actualizado el tablero de trabajo | I | A | R | — | I |
+| Aceptar el Incremento en la Sprint Review | A / R | C | C | C | I |
+| Evaluar y decidir las solicitudes de cambio | A / R | C | C | C | I |
+| Gestionar el registro de riesgos | C | A / R | R | — | I |
+| Controlar el cronograma y los costos | A | R | C | I | I |
+| Comunicar avances al dueño | A / R | C | C | I | — |
+| Actualizar el Expediente del Proyecto | C | A | R | — | I |
+| Preparar y presentar la entrega final | C | A | R | I | I |
+
+---
+
+## Semana 10: Liderazgo, toma de decisiones y manejo de conflictos
+
+### 10.1 Registro de Solicitudes de Cambio
+
+#### 10.1.1 Flujo de un cambio
+
+| Paso | Qué ocurre | Responsable |
+|---|---|---|
+| 1. Solicitud | Cualquier interesado puede pedir un cambio; se registra con su descripción y justificación. | Ryan (Product Owner) |
+| 2. Evaluación | Se estima en puntos y se analiza su efecto en alcance, tiempo, costo y riesgo frente al Acta de Inicio. | John y Ryan |
+| 3. Decisión | Se aprueba, se difiere o se rechaza. Durante un Sprint no se acepta un cambio que comprometa el Sprint Goal. | Ryan (Product Owner) |
+| 4. Registro y comunicación | Se anota la decisión en este registro y se comunica al solicitante en la siguiente Sprint Review. | Ryan |
+
+#### 10.1.2 Registro
+
+| ID | Fecha | Solicitante | Descripción | Impacto | Decisión y justificación | Responsable | Sprint |
+|---|---|---|---|---|---|---|---|
+| CR-01 | 03/11/2026 | Dueño | Agregar SINPE Móvil como método de pago informativo, además de efectivo. | Alcance: valor nuevo en la lista de PB-12 · +0 puntos · sin costo · riesgo bajo | **Aprobado.** No requiere pasarela ni cobro en línea, por lo que respeta las exclusiones del Acta de Inicio. | Ryan | Sprint 4 |
+| CR-02 | 17/11/2026 | Dueño | Cobrar los pedidos en línea con tarjeta. | +13 puntos · +1 Sprint · comisiones por transacción · riesgo alto por manejo de datos de pago | **Rechazado.** El Acta de Inicio excluye los pagos en línea y el proyecto no admite costos recurrentes adicionales al dominio. | Ryan | — |
+| CR-03 | 17/11/2026 | Dueño | Avisar al cliente por WhatsApp cuando cambie el estado de su pedido. | +8 puntos · +1 Sprint · costo por mensaje del servicio de mensajería · riesgo medio por dependencia de un tercero | **Diferido** a una segunda versión, fuera del plazo académico. No cabe en el Sprint 5 sin desplazar PB-09 y PB-11. | Ryan | Release 2 |
+
+### 10.2 Working Agreements
+
+Acuerdos de trabajo de John y Ryan. Cada uno se cerró con puño de cinco y puede verificarse durante el Sprint.
+
+| N.° | Área | Acuerdo | Verificación | Puño de cinco (John / Ryan) |
+|---|---|---|---|---|
+| 1 | Comunicación | Coordinamos el trabajo por el chat del equipo y confirmamos por escrito, el mismo día, toda decisión del proyecto en el issue o en el acta correspondiente. | Cada decisión tiene su registro escrito. | 5 / 5 |
+| 2 | Comunicación | Respondemos las consultas que bloquean una tarea el mismo día y las demás en un máximo de 24 horas. | Tiempo de respuesta en el chat del equipo. | 4 / 5 |
+| 3 | Ritmo de trabajo | Hacemos el Daily Scrum de lunes a viernes, por llamada y en un máximo de 15 minutos. | Asistencia a cada Daily del Sprint. | 5 / 4 |
+| 4 | Ritmo de trabajo | Mencionamos en el Daily toda tarjeta que lleve más de dos días en «En proceso». | Ninguna tarjeta supera dos días sin mencionarse. | 5 / 5 |
+| 5 | Calidad | Revisamos los cambios del otro integrante en menos de 24 horas desde que pasan a «En revisión». | Tiempo de permanencia en «En revisión» en el tablero. | 5 / 5 |
+| 6 | Calidad | Movemos una tarjeta a «Terminada» solo cuando cumple la regla del tablero y la Definition of Done. | Revisión de las tarjetas terminadas en la Sprint Review. | 5 / 5 |
+| 7 | Decisiones | Ryan decide qué se construye y en qué orden; las decisiones técnicas se toman por consenso con puño de cinco. Si no hay consenso, hacemos una prueba corta de máximo un día y decidimos con sus resultados. | Registro de la decisión y, cuando aplique, de la prueba realizada. | 4 / 5 |
+| 8 | Conflictos | Planteamos los desacuerdos con hechos observables y primero entre nosotros. Si no se resuelven en 48 horas, se tratan en la Retrospective y, si persisten, se escalan a los docentes. | Desacuerdos resueltos o escalados dentro del plazo. | 5 / 4 |
+| 9 | Cambios | Registramos toda solicitud de cambio en el Registro de Solicitudes de Cambio antes de trabajarla. | Cada cambio trabajado tiene su CR. | 5 / 5 |
+
+**Acordados el 18/11/2026** y firmados en el commit por John Alejandro Araya Echeverría y Ryan Eliecer Vega Solano. **Fecha de revisión:** Sprint Retrospective del Sprint 5 (01/12/2026).
+
+### 10.3 Registro de decisiones
+
+Las decisiones del proyecto se toman en el nivel más bajo posible: Ryan, como Product Owner, decide qué se construye y en qué orden; los Developers deciden cómo construirlo.
+
+| ID | Fecha | Decisión | Método | Quién decide | Justificación | Registro |
+|---|---|---|---|---|---|---|
+| D-01 | 23/09/2026 | Gestionar el proyecto con un enfoque híbrido. | Consenso | John y Ryan | El plazo académico y las restricciones son fijos, mientras que las funciones se validan con el dueño en cada Sprint. | [2.5](#25-enfoque-de-gestión-del-proyecto) |
+| D-02 | 30/09/2026 | Excluir los pagos en línea y usar servicios en planes gratuitos. | Consulta al dueño | Ryan | El negocio no admite comisiones ni costos recurrentes adicionales al dominio. | [3.1](#31-acta-de-inicio-project-charter) |
+| D-03 | 07/10/2026 | Ejecutar cinco Sprints de dos semanas. | Consenso | John y Ryan | Permite cinco revisiones con el dueño dentro de las diez semanas de desarrollo. | [4.4](#44-plan-de-sprints-de-diez-semanas) |
+| D-04 | 28/10/2026 | Fijar límites WIP de 2 tareas en proceso y 1 en revisión. | Consenso con puño de cinco | John y Ryan | Con dos desarrolladores, cada uno trabaja una tarea a la vez y las revisiones no se acumulan. | [7.3](#73-tablero-de-trabajo-y-límites-wip) |
+| D-05 | 03/11/2026 | Aprobar CR-01 (SINPE Móvil como método de pago informativo). | Consulta al equipo | Ryan | No cambia la estimación ni requiere pasarela de pago. | [10.1](#101-registro-de-solicitudes-de-cambio) |
+| D-06 | 11/11/2026 | Gestionar el tablero de trabajo en Trello. | Consenso | John y Ryan | Herramienta conocida por ambos, accesible para los docentes con un enlace. | [7.3](#73-tablero-de-trabajo-y-límites-wip) |
+| D-07 | 17/11/2026 | Rechazar CR-02 (pago en línea) y diferir CR-03 (avisos por WhatsApp). | Consulta al equipo y al dueño | Ryan | CR-02 contradice el Acta de Inicio; CR-03 no cabe en el Sprint 5 sin desplazar PB-09 y PB-11. | [10.1](#101-registro-de-solicitudes-de-cambio) |
+| D-08 | 30/11/2026 | Valorar el trabajo del equipo con una tarifa de referencia por hora. | Consenso | John y Ryan | Permite estimar el costo de personal por Sprint y por tarea con una base verificable. | [6.5](#65-costo-del-equipo-de-desarrollo) |
+
+### 10.4 Evidencias del proyecto
+
+| Evidencia | Dónde se encuentra | Sección relacionada |
+|---|---|---|
+| Expediente del Proyecto e historial de commits | Repositorio [JohnArayaE/ISW-912-Sistema-Pizzeria](https://github.com/JohnArayaE/ISW-912-Sistema-Pizzeria) | Todo el expediente |
+| Mapa Poder-Interés | `assets/mapa-poder-interes.png` en el repositorio | [2.3](#23-mapa-poder-interés) |
+| Tablero de trabajo con las 44 tareas | [Tablero de Trello](https://trello.com/b/9Jm95Axy/moyas-pizza-tablero-scrum-isw-912) | [7.3](#73-tablero-de-trabajo-y-límites-wip) |
+| Matriz de estimación y Cronograma de Entregas | Expediente | [6.1](#61-matriz-de-estimación) y [6.2](#62-cronograma-de-las-diez-semanas) |
+| Burndown del release y costo de personal | Expediente | [6.4](#64-seguimiento-de-puntos-y-gasto) y [6.5](#65-costo-del-equipo-de-desarrollo) |
+| Matriz de riesgos y plan de mitigación | Expediente | [8.2](#82-matriz-y-registro-de-riesgos) y [8.4](#84-plan-de-respuesta-y-mitigación) |
+| Actas de Sprint Review y Retrospective | Expediente | [9.1](#91-acta-de-sprint-review--sprint-3) y [9.2](#92-acta-de-sprint-retrospective--sprint-3) |
+| Registro de cambios y de decisiones | Expediente | [10.1](#101-registro-de-solicitudes-de-cambio) y [10.3](#103-registro-de-decisiones) |
+| Historial de versiones del expediente | Expediente | [Bitácora de cambios](#bitácora-de-cambios) |
+
+### 10.5 Preparación de la entrega final
+
+La entrega oficial de la Semana 11 incluye el Expediente completo, el Informe Final, la demostración y la defensa oral, en la que cada integrante responde por sus secciones.
+
+| Bloque | Contenido | Responsable | Apoyo |
+|---|---|---|---|
+| 1. Problema y propuesta | Problema, valor esperado, Acta de Inicio y Scrum Team (Semanas 1 y 3). | Ryan | Expediente |
+| 2. Interesados y contexto | Registro, mapa Poder-Interés, EEFs y estructura organizacional (Semanas 2 y 3). | John | Mapa Poder-Interés |
+| 3. Alcance y backlog | Product Backlog, historias de usuario y criterios de aceptación (Semanas 4 y 5). | Ryan | Expediente |
+| 4. Planificación y costos | Estimación, cronograma, burndown y costo del equipo (Semana 6). | John | Burndown y tablas de costos |
+| 5. Ejecución y seguimiento | Sprint Backlogs, DoD, tablero y plan de comunicaciones (Semanas 4 y 7). | John | Tablero de Trello |
+| 6. Riesgos | Matriz de riesgos, mapa de calor y adquisiciones (Semana 8). | John | Mapa de calor |
+| 7. Equipo y gobernanza | Actas, RACI, cambios, decisiones y Working Agreements (Semanas 9 y 10). | Ryan | Expediente |
+| 8. Cierre | Resultado del release y lecciones aprendidas del Informe Final. | Ryan y John | Informe Final |
+
+**Lista de verificación antes de la entrega**
+
+- [ ] Expediente actualizado en el repositorio, con su commit y su entrada en la bitácora.
+- [ ] Tablero de Trello con el estado final de las tareas.
+- [ ] Enlaces del expediente revisados.
+- [ ] Informe Final redactado.
+- [ ] Reparto de bloques ensayado por ambos integrantes.
+
+---
+
 ## Bitácora de cambios
 
 | ID | Fecha | Cambio | Alcance |
@@ -1247,3 +1556,8 @@ El equipo desarrollará el catálogo, el carrito, el registro de pedidos y el pa
 | B-07 | 11/11/2026 | Actualización del presupuesto del dominio según la tarifa de Namecheap vigente desde el 01/11/2026. | Desembolso previsto de S5: US$16,18; renovación anual estimada: US$20,18. |
 | B-08 | 11/11/2026 | Registro del avance de los Sprints 1 a 4, velocidad medida, burndown real y estado del tablero del Sprint 4. Estructura organizacional del negocio, riesgo R-11, acción GR-11 y cronograma de revisión de riesgos desde el Sprint 4. | 28 tareas terminadas, 34 puntos cerrados y 11 riesgos registrados. |
 | B-09 | 11/11/2026 | Creación del tablero del proyecto en Trello con las 44 tareas de los Sprint Backlogs en su estado actual. | Enlace al tablero en la sección 7.3. |
+| B-10 | 30/11/2026 | Costo de referencia del equipo de desarrollo: tarifa por hora, pago por desarrollador y por Sprint, costo por tarea y seguimiento. | Sección 6.5: 200 horas y presupuesto de personal del release. |
+| B-11 | 30/11/2026 | Actas de Sprint Review y Sprint Retrospective del Sprint 3. | Semana 9: acciones de mejora A-01 y A-02. |
+| B-12 | 30/11/2026 | Registro de Solicitudes de Cambio y Working Agreements del equipo. | Semana 10: CR-01 a CR-03 y nueve acuerdos. |
+| B-13 | 30/11/2026 | Registro del cierre del Sprint 4 y del avance del Sprint 5. | 41 de 44 tareas terminadas y 52 de 62 puntos cerrados. |
+| B-14 | 30/11/2026 | Matriz de responsabilidades (RACI), registro de decisiones, evidencias del proyecto y preparación de la entrega final. | Secciones 9.3, 10.3, 10.4 y 10.5. |
