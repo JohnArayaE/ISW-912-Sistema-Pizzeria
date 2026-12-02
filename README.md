@@ -7,7 +7,7 @@
 **Universidad Técnica Nacional**  
 **Sede Regional de San Carlos**
 
-**Docentes:** Deiver Cubero Molina y Yesenia  
+**Docentes:** Deiver Cubero Molina y Yesenia Calvo
 **Estudiantes:** John Alejandro Araya Echeverría y Ryan Eliecer Vega Solano  
 **Septiembre de 2026**
 
